@@ -1,4 +1,4 @@
-import { createBlock } from "./Block.model"
+import { createBlock } from "./createBlock"
 
 describe('Block Model', () => {
   describe('create block', () => {
