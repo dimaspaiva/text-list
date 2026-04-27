@@ -41,13 +41,13 @@ Goal: a test command that runs and passes before any real features exist.
 Goal: define the shape of editor state and the functions that operate on it — no UI yet.
 
 - [ ] Create `src/editor/blockModel.ts`
-  - [ ] Define `BlockType` union: `'paragraph' | 'heading1' | 'heading2' | 'heading3' | 'bulletList' | 'orderedList' | 'todo' | 'codeBlock' | 'blockquote' | 'divider'`
-  - [ ] Define `Block` interface: `{ id, type, content, checked? }`
-  - [ ] Write `createBlock(type, content?)` factory — generates a unique `id` via `crypto.randomUUID()`
+  - [x] Define `BlockType` union: `'paragraph' | 'heading1' | 'heading2' | 'heading3' | 'bulletList' | 'orderedList' | 'todo' | 'codeBlock' | 'blockquote' | 'divider'`
+  - [x] Define `Block` interface: `{ id, type, content, checked? }`
+  - [x] Write `createBlock(type, content?)` factory — generates a unique `id` via `crypto.randomUUID()`
   - [ ] Write `splitBlock(block, offset)` — splits `content` at cursor offset, returns two blocks
   - [ ] Write `mergeBlocks(upper, lower)` — concatenates content, keeps `upper.id`
 - [ ] Write unit tests for all model functions
-  - [ ] `createBlock` returns a block with correct type and a unique id
+  - [x] `createBlock` returns a block with correct type and a unique id
   - [ ] `splitBlock` splits content at the correct character position
   - [ ] `mergeBlocks` concatenates content and discards the lower block's id
 
