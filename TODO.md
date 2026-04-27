@@ -44,11 +44,11 @@ Goal: define the shape of editor state and the functions that operate on it — 
   - [x] Define `BlockType` union: `'paragraph' | 'heading1' | 'heading2' | 'heading3' | 'bulletList' | 'orderedList' | 'todo' | 'codeBlock' | 'blockquote' | 'divider'`
   - [x] Define `Block` interface: `{ id, type, content, checked? }`
   - [x] Write `createBlock(type, content?)` factory — generates a unique `id` via `crypto.randomUUID()`
-  - [ ] Write `splitBlock(block, offset)` — splits `content` at cursor offset, returns two blocks
+  - [x] Write `splitBlock(block, offset)` — splits `content` at cursor offset, returns two blocks
   - [ ] Write `mergeBlocks(upper, lower)` — concatenates content, keeps `upper.id`
 - [ ] Write unit tests for all model functions
   - [x] `createBlock` returns a block with correct type and a unique id
-  - [ ] `splitBlock` splits content at the correct character position
+  - [x] `splitBlock` splits content at the correct character position
   - [ ] `mergeBlocks` concatenates content and discards the lower block's id
 
 ---
